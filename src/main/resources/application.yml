@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: batch
+
+  datasource:
+    url: jdbc:postgresql://localhost:15432/batch_db
+    username: batch_user
+    password: batch_password
+
+  batch:
+    jdbc:
+      initialize-schema: always
+
+    job:
+      enabled: false
