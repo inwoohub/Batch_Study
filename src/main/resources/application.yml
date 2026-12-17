@@ -3,7 +3,7 @@ spring:
     name: batch
 
   datasource:
-    url: jdbc:postgresql://localhost:15432/batch_db
+    url: jdbc:postgresql://localhost:15432/batch_db?currentSchema=batch_study
     username: batch_user
     password: batch_password
 
@@ -12,4 +12,5 @@ spring:
       initialize-schema: always
 
     job:
-      enabled: false
+      enabled: true
+      name: ${jobName:nullJob}
